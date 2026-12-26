@@ -1,0 +1,117 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111;
+  font-family: sans-serif;
+}
+
+.login-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.game-label {
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* ===== Форма входа ===== */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  min-width: 320px;
+  border: 1px solid #fff;
+  background: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.form-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  font-weight: normal;
+}
+
+.form-label {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.form-input {
+  padding: 8px 10px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.form-input::placeholder {
+  color: #fff;
+  opacity: 0.3;
+}
+
+.form-input:focus {
+  border-color: #0f0;
+  background: rgba(0, 255, 0, 0.05);
+}
+
+/* ===== Кнопки ===== */
+.button-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.form-button {
+  flex: 1 1 0;
+  padding: 10px 10px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.form-button:hover {
+  background: #fff;
+  color: #111;
+}
+
+/* кнопка Znake — зелёный акцент */
+.form-button--accent {
+  border-color: #0f0;
+  color: #0f0;
+}
+
+.form-button--accent:hover {
+  background: #0f0;
+  color: #111;
+}
