@@ -1,0 +1,104 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111;
+  font-family: sans-serif;
+}
+
+canvas {
+  border: 1px solid white;
+  display: block;
+}
+
+/* ===== Обёртка игры ===== */
+.game-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-right: 80px;
+  padding-top: 40px; /* место под кнопку над полем */
+}
+
+.game-label {
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.game-field {
+  position: relative;
+}
+
+/* ===== Кнопка ===== */
+.form-button {
+  padding: 10px 10px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.form-button:hover {
+  background: #fff;
+  color: #111;
+}
+
+.form-button--danger {
+  border-color: #f33;
+  color: #f33;
+}
+
+.form-button--danger:hover {
+  background: #f33;
+  color: #111;
+}
+
+/* Кнопка «Выйти» — над левой границей поля */
+.game-field .form-button {
+  position: absolute;
+  left: 0;
+  top: -46px; /* -38px (высота кнопки) - 8px (отступ) */
+  z-index: 10;
+  width: auto;
+}
+
+/* ===== Надписи play/pause и score ===== */
+.pause-label,
+.score {
+  position: absolute;
+  right: -12px;
+  transform: translateX(100%);
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.pause-label {
+  top: 0;
+}
+
+.score {
+  top: 22px;
+}
